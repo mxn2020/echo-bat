@@ -1,0 +1,17 @@
+{
+  "lives": 3,
+  "speed": 6.6,
+  "yawRate": 2.05,
+  "pitchRate": 1.15,
+  "pitchMax": 0.5,
+  "radius": 0.48,
+  "pingRadius": 15,
+  "pingHold": 1.65,
+  "pingGap": 0.28,
+  "invuln": 1.05,
+  "spawnGrace": 1.25,
+  "camBack": 2.6,
+  "camLift": 1.15,
+  "collect": 1.55,
+  "exitReach": 2.3
+}

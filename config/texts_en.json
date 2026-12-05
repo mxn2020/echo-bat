@@ -1,0 +1,13 @@
+{
+  "title": "Echo Bat",
+  "ready": "You fly forward in the dark. WASD, arrows, drag, or the stick steers. Space or Ping shows wall posts and moths. A wall takes a life.",
+  "steer": "WASD / stick steers · Space pings",
+  "fly": "Fly",
+  "again": "Fly again",
+  "win": "You found the way out.",
+  "lose": "You hit the rock.",
+  "lives": "Lives",
+  "moths": "Moths",
+  "best": "Best",
+  "ping": "Ping"
+}
